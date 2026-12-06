@@ -14,7 +14,8 @@
     },
     "bannerUrl":"banner.png",
     "githubRepos":[
-        "Gravinium-VR/Jilwer"
+        "Gravinium-VR/Jilwer",
+        "Gravinium-VR/UnifiedRayTracing"
     ],
     "packages":[]
 }
